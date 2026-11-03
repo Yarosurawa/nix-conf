@@ -51,7 +51,9 @@
   # Select internationalisation properties.
   i18n.defaultLocale = "ja_JP.UTF-8";
 
-	i18n.extraLocales = ["en_IE.UTF-8"];
+	i18n.extraLocales = [
+		"en_IE.UTF-8/UTF-8"
+	];
 
   # i18n.extraLocaleSettings = {
   #   LC_ADDRESS = "en_IE.UTF-8";
@@ -65,11 +67,11 @@
   #   LC_TIME = "ja_JP.UTF-8";
   # };
 
-	i18n.supportedLocales = [
-    "ja_JP.UTF-8/UTF-8"
-    "en_IE.UTF-8/UTF-8"
-    "en_US.UTF-8/UTF-8"
-  ];
+	# i18n.supportedLocales = [
+	#    "ja_JP.UTF-8/UTF-8"
+	#    "en_IE.UTF-8/UTF-8"
+	#    "en_US.UTF-8/UTF-8"
+	#  ];
 
   i18n.inputMethod = {
     enable = true;
