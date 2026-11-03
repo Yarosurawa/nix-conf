@@ -37,6 +37,7 @@ in
       clock = true;
       timestr = "%H:%M:%S";
       datestr = "%A, %d %B";
+			font = "Kochi Substitute";
       font-size = 36;
 
       # Password indicator
@@ -104,7 +105,7 @@ in
 		enable = true;
 		theme = "dmenu";
 		settings = {
-			location = "top-left";
+			location = 0;
 			terminal = "kitty";
 		};
 	};
