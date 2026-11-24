@@ -13,6 +13,7 @@ vim.lsp.enable("vim-glsl")
 vim.lsp.enable('rust_analyzer');
 vim.lsp.enable('pyright');
 vim.lsp.enable('clangd');
+vim.lsp.enable('rnix');
 
 local cmp = require("cmp")
 

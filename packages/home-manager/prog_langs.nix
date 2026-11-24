@@ -18,5 +18,8 @@
 		fd
 		bc	
 		nasm
+
+		python314Packages.qiskit
+		python314Packages.numpy
   ];
 }

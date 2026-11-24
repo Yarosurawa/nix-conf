@@ -13,9 +13,24 @@ let
 			hash = "sha256-d9ZkC0xw8mhOUHIXwBI5y2agO0C/oNcw9lst7H0rH08=";
     };
   };
+
+	agentic-nvim = pkgs.vimUtils.buildVimPlugin {
+    pname = "agentic.nvim";
+    version = "unstable";
+    src = pkgs.fetchFromGitHub {
+      owner = "carlos-algms";
+      repo = "agentic.nvim";
+      rev = "main";            # pin a commit in practice
+      hash = "sha256-LfjVF0Elq0VQLxO3LQZKjt6IdsK2JvUlW8mw1EeA+Hk="; 
+    };
+    doCheck = false;
+  };
 in
 {
-  xdg.configFile."nvim".source = ./nvim;
+  xdg.configFile = {
+		"nvim".source = ./nvim;
+		"rmpc".source = ./rmpc;
+	};
 
 	home.packages = with pkgs; [
 		net-tools
@@ -24,9 +39,11 @@ in
 		lazyrsync
 		clock-rs
 		tldr
+		wrangler
 	];
 
   programs = {
+		rmpc.enable = true; 
     cava = {
 			enable = true;
 			settings = {
@@ -71,7 +88,6 @@ in
 
       extraPackages = with pkgs; [
         ripgrep fd
-
         lua-language-server
         typescript-language-server
         typescript
@@ -84,6 +100,7 @@ in
         clang-tools          
 				rust-analyzer
 				pyright
+				nixpkgs-fmt
 				asm-lsp
 
 				rustfmt
@@ -137,6 +154,7 @@ in
 
 				vim-glsl
 				sunbather
+				agentic-nvim
       ];
     };
 

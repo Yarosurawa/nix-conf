@@ -31,7 +31,7 @@
 		kdePackages.dolphin
 		zstd
 		github-cli
-		rmpc # Music Player
+		# rmpc # Music Player
 		kew # Another Music Player
 		xplr # File Explorer
 		mpd 
@@ -42,5 +42,7 @@
 		osu-lazer-bin
 		cisco-packet-tracer_9
 		tuxedo #to-do thingy 
+		opencode
+		claude-agent-acp
   ];
 }

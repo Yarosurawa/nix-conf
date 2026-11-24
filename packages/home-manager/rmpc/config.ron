@@ -1,0 +1,9 @@
+#![enable(implicit_some)]
+#![enable(unwrap_newtypes)]
+#![enable(unwrap_variant_newtypes)]
+(
+	address: "127.0.0.1:6600",
+	volume_step: 5,
+	cache_dir: Some("/home/youruser/.cache/rmpc"),
+	theme: "cattpucchin",
+)
