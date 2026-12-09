@@ -31,7 +31,6 @@
 		kdePackages.dolphin
 		zstd
 		github-cli
-		# rmpc # Music Player
 		kew # Another Music Player
 		xplr # File Explorer
 		mpd 

@@ -11,7 +11,12 @@
   home.username = "yaro";
   home.homeDirectory = "/home/yaro";
 
-	wayland.windowManager.hyprland.settings.monitor = "eDP-1, 1920x1020@120, 0x0, 1";
+	wayland.windowManager.hyprland.settings.monitor = {
+		output = "eDP-1";
+		mode = "1920x1020@120";
+		position = "0x0";
+		scale = 1;
+	};
   # This value determines the Home Manager release that your configuration is
   # compatible with. This helps avoid breakage when a new Home Manager release
   # introduces backwards incompatible changes.
