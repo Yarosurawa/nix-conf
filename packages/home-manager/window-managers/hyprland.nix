@@ -140,7 +140,7 @@ in
 				# Apps
 				(bind "${mod} + RETURN"         (exec term) null)
 				(bind "${mod} + E"              (exec explorer) null)
-				(bind "${mod} + B"              (exec "vivaldi") null)
+				(bind "${mod} + B"              (exec "zen-beta") null)
 				(bind "${mod} + SHIFT + B"      (exec "wbar_toggle") null)
 				(bind "SUPER + SHIFT + code:201" (exec "${term} btop") null)
 				(bind "${mod} + menu"           (exec "discord") null)
