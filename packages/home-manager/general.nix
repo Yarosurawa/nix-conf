@@ -13,6 +13,7 @@
   home.packages = with pkgs; [
     steam
 		prismlauncher
+		vul # laitn bible
 		wev #input check
 		obsidian
     discord

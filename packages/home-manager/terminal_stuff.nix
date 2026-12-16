@@ -32,6 +32,8 @@ in
 		"rmpc".source = ./rmpc;
 	};
 
+	xdg.dataFile."nvim/vue-plugin-path".text = "${pkgs.vue-language-server}/lib/language-tools/packages/language-server";
+
 	home.packages = with pkgs; [
 		net-tools
 		tree
@@ -137,6 +139,8 @@ in
 
 				vim-vue-plugin
 				vim-vue
+
+				tsc-nvim
 
 				conform-nvim
 				nvim-lint

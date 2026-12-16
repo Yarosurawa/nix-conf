@@ -5,7 +5,6 @@
     luajit
     luarocks-nix
     nodejs
-    python3
 		rustc
 		cargo
     pipx
@@ -19,7 +18,10 @@
 		bc	
 		nasm
 
-		python314Packages.qiskit
-		python314Packages.numpy
-  ];
+		(python3.withPackages (python-pkgs: with python-pkgs; [
+			pandas
+			requests
+			pycrypto
+		]))
+	];
 }

@@ -1,9 +1,40 @@
 
 -- LSP
 
+vim.lsp.config('lua_ls', {
+  settings = {
+    Lua = {
+      runtime = { version = 'LuaJIT' },
+      diagnostics = { globals = { 'vim' } },
+      workspace = {
+        checkThirdParty = false,
+        library = { vim.env.VIMRUNTIME, vim.fn.stdpath('config') },
+      },
+    },
+  },
+})
+
+vim.lsp.config('vtsls', {
+  filetypes = { 'javascript', 'javascriptreact', 'typescript', 'typescriptreact', 'vue' },
+  settings = {
+    vtsls = {
+      tsserver = {
+        globalPlugins = {
+          {
+            name = '@vue/typescript-plugin',
+            location = vim.fn.readfile(vim.fn.stdpath('data') .. '/vue-plugin-path')[1],
+            languages = { 'vue' },
+            configNamespace = 'typescript',
+          },
+        },
+      },
+    },
+  },
+})
+
 vim.lsp.enable('ts_ls')
-vim.lsp.enable('vtsls')
 vim.lsp.enable('emmet_ls')
+vim.lsp.enable({"vtsls", "vue_ls"})
 vim.lsp.enable('lua_ls')
 vim.lsp.enable('html')
 vim.lsp.enable('cssls')
