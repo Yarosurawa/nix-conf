@@ -122,6 +122,8 @@ in
 				nvim-vtsls
 				autoclose-nvim
 
+				vim-tpipeline
+
 				alpha-nvim
 
 				bufferline-nvim

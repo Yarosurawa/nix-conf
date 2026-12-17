@@ -46,6 +46,8 @@ vim.lsp.enable('pyright');
 vim.lsp.enable('clangd');
 vim.lsp.enable('rnix');
 
+-- CMP supported by lsp --
+
 local cmp = require("cmp")
 
 cmp.setup({
@@ -67,6 +69,8 @@ cmp.setup({
   },
 })
 
+-- prettier setup --
+
 require("conform").setup({
   formatters_by_ft = {
     javascript = { "prettier" },
@@ -83,6 +87,7 @@ vim.keymap.set("n", "<leader>f", function()
   require("conform").format({ async = true })
 end)
 
+-- DAP config -- 
 
 local dap = require("dap")
 
@@ -107,31 +112,29 @@ dap.configurations.cpp = {
 
 dap.configurations.c = dap.configurations.cpp
 
+-- BufferLine --
 require("bufferline").setup({})
 
 vim.keymap.set("n", "<S-l>", ":BufferLineCycleNext<CR>")
 vim.keymap.set("n", "<S-h>", ":BufferLineCyclePrev<CR>")
 vim.keymap.set("n", "<leader>bd", ":bdelete<CR>")
 
+
+-- Neo Tree (explorer) --
 require("neo-tree").setup({
 	source_selector = {
 		winbar = true,
-		statusline = true
+		statusline = false
 	}
 })
 
-require("notify").setup({ })
+-- Notifications --
+
+require("notify").setup({})
 vim.notify = require("notify")
 
-require("noice").setup({})
-
-require('lualine').setup({
-	options = {
-		theme = "gruvbox-material",
-	}
-})
-
-require("autoclose").setup({})
+-- STATUS LINE BEFORE I PUT IT INTO TMUX
+require('lualine').setup({})
 
 require("ibl").setup({
   indent = {
@@ -141,3 +144,7 @@ require("ibl").setup({
     enabled = true,
   },
 })
+
+-- require("vim-tpipeline").setup({})
+require("noice").setup({})
+require("autoclose").setup({})
