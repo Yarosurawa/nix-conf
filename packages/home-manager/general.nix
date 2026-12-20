@@ -11,39 +11,39 @@
 	};
 
   home.packages = with pkgs; [
-    steam
-		prismlauncher
 		anki
-		vul # laitn bible
-		wev #input check
-		obsidian
-    discord
-		telegram-desktop
-		whatsapp-electron
-		proton-vpn
 		bitwarden-desktop
-		playerctl #for controlling the media players 
+		blueman bluez
+		bookworm
+		cisco-packet-tracer_9
+		colo # showing what a color looks like in term
+		discord
+		easyeffects #voice mixer
+		exiftool
+		github-cli
+		kdePackages.dolphin
+		kew # Another Music Player
+		leaf-markdown-viewer
 		libreoffice-qt-stable
 		minefair #really wellmade minesweeper
-		unzip
-		qimgv #img viewer
-		easyeffects #voice mixer
-		colo # showing what a color looks like in term
-		blueman bluez
-		kdePackages.dolphin
-		zstd
-		github-cli
-		kew # Another Music Player
-		xplr # File Explorer
-		mpd 
-	  exiftool
-		qbittorrent
-		leaf-markdown-viewer
+		mpd
+		obsidian
+		opencode
 		opentabletdriver # Tablet driver
 		osu-lazer-bin
-		cisco-packet-tracer_9
-		tuxedo #to-do thingy 
-		opencode
-		claude-agent-acp
-  ];
+		playerctl #for controlling the media players
+		prismlauncher
+		proton-vpn
+		qbittorrent
+		qimgv #img viewer
+		steam
+		telegram-desktop
+		tuxedo #to-do thingy
+		unzip
+		vul # laitn bible
+		wev #input check
+		whatsapp-electron
+		xplr # File Explorer
+		zstd
+	];
 }
